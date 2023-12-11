@@ -1,3 +1,5 @@
-# on click 
+# On Click 
 
-Voor mijn eerste event ga ik click gebruiken om een beetje in te komen. Ik wil dat er on-click iets te voor schijn komt
+bij mijn eerste event wil ik dat de background-color verandert naar rood met een transition, en dit wanneer je klikt met je linker muisknop.
+
+
