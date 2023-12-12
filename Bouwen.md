@@ -16,5 +16,8 @@ frontend.addEventListener('click', function(){
 
 ``` 
 
+<img width="204" alt="Scherm­afbeelding 2023-12-12 om 19 38 56" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/fb0d2544-300a-435a-bfe6-edee1c40ed69">
+
+<img width="194" alt="Scherm­afbeelding 2023-12-12 om 19 39 03" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/555d15e5-3577-403d-84fa-06769e160e80">
 
 
