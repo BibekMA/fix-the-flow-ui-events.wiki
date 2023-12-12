@@ -29,3 +29,6 @@ Stap 3: Vervolgens heb ik de event 'dblclick' eraan toegevoegd, dit zorgt er voo
 Stap 4: Als laatst heb ik aangegeven Welke CSS ik wil laten toevoegen. <br/>
 
 
+<img width="221" alt="Scherm­afbeelding 2023-12-12 om 19 41 47" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/ab26f128-75b1-4fa0-b00b-5f543ad9e18f">
+
+<img width="180" alt="Scherm­afbeelding 2023-12-12 om 19 41 42" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/471577f0-6075-45fa-b7dc-f95122f2cda4">
