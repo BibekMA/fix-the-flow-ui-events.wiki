@@ -1,9 +1,9 @@
 
 ### click
 
-stap 1: Ik heb als eerste een klein stukje CSS geschreven dat later d.m.v. JS wordt geselecteerd. <br/>
+Stap 1: Ik heb als eerste een klein stukje CSS geschreven dat later d.m.v. JS wordt geselecteerd. <br/>
 Stap 2: Met de query selecter heb ik de Ankertag geslecteerd <br/>
-Stap 3: Vervolgens heb ik de event 'click eraan toegevoegd' en overigens ook function () <br/>
+Stap 3: Vervolgens heb ik de event 'click' eraan toegevoegd en overigens ook function () <br/>
 Stap 4: Als laatst heb ik aangegeven Welke CSS ik wil laten toevoegen. <br/>
 
 
@@ -19,5 +19,13 @@ frontend.addEventListener('click', function(){
 <img width="204" alt="Scherm­afbeelding 2023-12-12 om 19 38 56" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/fb0d2544-300a-435a-bfe6-edee1c40ed69">
 
 <img width="194" alt="Scherm­afbeelding 2023-12-12 om 19 39 03" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/555d15e5-3577-403d-84fa-06769e160e80">
+
+
+### dblclick
+
+Stap 1: Ik heb als eerste een klein stukje CSS geschreven dat later d.m.v. JS wordt geselecteerd. <br/>
+Stap 2: Met de query selecter heb ik de Ankertag geslecteerd <br/>
+Stap 3: Vervolgens heb ik de event 'dblclick' eraan toegevoegd, dit zorgt er voor dat op het moment dat je twee keer met linker muisknop ergens op klikt er een interactie plaats vindt <br/>
+Stap 4: Als laatst heb ik aangegeven Welke CSS ik wil laten toevoegen. <br/>
 
 
