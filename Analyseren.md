@@ -1,8 +1,17 @@
-## On Click 
+## DOD 
 
-bij mijn eerste event wil ik dat de background-color verandert naar rood met een transition, en dit wanneer je klikt met je linker muisknop. Ik heb dit gedaan in drie stappen. 
+Deze opdracht is done als:
 
+ - Je hebt minstens tien interactie experimenten in code geïmplementeerd;
+ - Alle schetsen voor interacties zijn opgenomen in je wiki;
+ - Bij elke schets staat een korte beschrijving van de interactie;
+ - Bij elke schets staat een korte uitleg hoe je code werkt;
+ - Je werk is te bekijken via GitHub Pages;
+(extra credits!)
 
-## dubbel click 
+ - Je hebt interactie experimenten voor alle twintig elementen geïmplementeerd;
+ - Je hebt ingewikkelde device-orientation events geïmplementeerd;
+(eeuwige roem)
 
-Voor mijn tweede event ga ik aan de slag met dubbel click. Dit lijkt heel erg op "click" event, alleen heb je als event "dalclick". Na het dubbel klikken wil dat de Widt toe neemt 
+ -  Je hebt een shake interactie geïmplementeerd waarmee alle elementen in het scherm naar beneden vallen;
+ -  De shake interactie werkt in zowel landscape als portrait oriëntatie.
