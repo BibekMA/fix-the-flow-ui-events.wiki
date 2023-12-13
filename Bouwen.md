@@ -54,4 +54,26 @@ Zo ziet het eruit als je er vanaf gaat met je muis:
 <img width="247" alt="Scherm­afbeelding 2023-12-13 om 10 27 02" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/72ca8b5a-916b-40a8-bc5e-8c469ca83562">
 
 
+### Keydown 
+
+Het key down event ziet er wat anders uit, het duurde daarom ook redelijk wat tijd om te maken. Als eerste heb ik zoals altijd de html geselecteerd met qeury selector. Daarna heb ik de functie opgeschreven, alleen ziet het er hier wat anders uit, i.p.v. direct function op te schrijven na je event, had ik opgeschreven met welke knop ik de event wil laten gebeuren. Pas daarna schreef ik de function. Ook moet je document schrijven i.p.v. sprint. Vervolgens geef je aan van if event key === 1, dus als je op 1 klikt is er een event. daarna schrijf je welke CSS je wilt hebben. 
+
+Zo ziet mijn code eruit 
+
+```
+/* button 5 */
+let sprint = document.querySelector('a:nth-of-type(5)') (hier wordt html geselecteerd)
+
+document.addEventListener('keydown', key1). (hier staat de event, + key1, i.p.v. gelijk function ()
+
+function key1(event){. (hier staat de function)
+  if (event.key === "1") {. (je geeft hier aan van, als je op 1 klikt is er een event.)
+    sprint.classList.toggle("btn5") (dit is de CSS die erin komt)
+  }
+}
+```
+
+
+
+
 
