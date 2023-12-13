@@ -41,7 +41,17 @@ als eerste heb ik een klein stukje CSS geschreven, vervolgens heb ik de anker ta
 <img width="98" alt="Scherm­afbeelding 2023-12-13 om 10 18 53" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/bd5bcd45-5b60-45e9-a40c-f542788aa8a1">
 
 
+### Mouse leave 
 
+Voor mouse leave, heb ik ook als eerst de CSS geschreven, daarna de html geselecteerd met query selector, vervolgens heb ik de event erin gestopt namelijk: 'mouseleave'. Als laatste heb ik erin geschreven met classlisttoggle welke css ik erin wil hebben 
+
+Zo ziet het eruit als je met je muis erop zit:
+
+<img width="259" alt="Scherm­afbeelding 2023-12-13 om 10 26 54" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/de881549-29f3-4b98-b614-dc0d82c571ef">
+
+Zo ziet het eruit als je er vanaf gaat met je muis:
+
+<img width="247" alt="Scherm­afbeelding 2023-12-13 om 10 27 02" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/72ca8b5a-916b-40a8-bc5e-8c469ca83562">
 
 
 
