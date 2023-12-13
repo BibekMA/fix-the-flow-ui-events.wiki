@@ -7,7 +7,7 @@ Stap 3: Vervolgens heb ik de event 'click' eraan toegevoegd en overigens ook fun
 Stap 4: Als laatst heb ik aangegeven Welke CSS ik wil laten toevoegen. <br/>
 
 
-```
+``` JS
 let frontend = document.querySelector('a:nth-of-type(1)')
 
 frontend.addEventListener('click', function(){
