@@ -31,3 +31,16 @@ Stap 4: Als laatst heb ik aangegeven Welke CSS ik wil laten toevoegen. <br/>
 <img width="180" alt="Scherm­afbeelding 2023-12-12 om 19 41 42" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/471577f0-6075-45fa-b7dc-f95122f2cda4">
 
 <img width="221" alt="Scherm­afbeelding 2023-12-12 om 19 41 47" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/ab26f128-75b1-4fa0-b00b-5f543ad9e18f">
+
+### Mouse over 
+
+als eerste heb ik een klein stukje CSS geschreven, vervolgens heb ik de anker tag in html geselecteerd met Query-selector. Daarna heb ik de event erin gezet namelijk 'mouseover'. Mouse over werkt eigenlijk hetzelfde als Hover, alleen is het geschreven in JS. Er vindt dus een interactie plaats op het moment dat je met je mouse over iets heen gaat. Als laatst heb ik class list toggle eraan toegevoegd, en hiermee aangegeven welke CSS ik erin wil hebben
+
+(het is een animatie dus kan niet echt laten zien. De animatie is Transform: rotateX(360deg);)
+ 
+![Uploading Scherm­afbeelding 2023-12-13 om 10.18.53.png…]()
+
+
+
+
+
