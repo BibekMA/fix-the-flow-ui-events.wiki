@@ -81,5 +81,19 @@ Nadat je klikt (op 1)
 
 <img width="182" alt="Scherm­afbeelding 2023-12-13 om 10 46 44" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/137c4ecf-8399-481d-8df7-4fecdfff6a26">
 
+### keyup 
+
+De keyup event lijkt heel erg op de keydown event, in je code is eigenlijk de grootste verschil de event, voor de rest ziet het er hetzelfde uit. Het verschil in de interactie is dat, met keydown vindt er een interactie plaats op het moment dat je knop inklikt, met keyup vindt de interactie pas plaats nadat je de knop loslaat.
+
+Voordat je knop loslaat 
+
+<img width="119" alt="Scherm­afbeelding 2023-12-13 om 10 50 36" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/430aafb1-5439-47ca-a7b1-6b88afc78772">
+
+Nadat je knop loslaat 
+
+<img width="110" alt="Scherm­afbeelding 2023-12-13 om 10 50 43" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/95ba7c73-c1d2-4bb4-bca3-6afb3a85ad14">
+
+
+
 
 
