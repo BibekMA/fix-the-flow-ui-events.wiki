@@ -73,7 +73,13 @@ function key1(event){. (hier staat de function)
 }
 ```
 
+Voordat je klikt (op 1)
 
+<img width="186" alt="Scherm­afbeelding 2023-12-13 om 10 46 38" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/d7eace58-f4f3-42cf-b00c-bd6165d112b0">
+
+Nadat je klikt (op 1)
+
+<img width="182" alt="Scherm­afbeelding 2023-12-13 om 10 46 44" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/137c4ecf-8399-481d-8df7-4fecdfff6a26">
 
 
 
