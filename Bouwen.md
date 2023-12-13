@@ -60,7 +60,7 @@ Het key down event ziet er wat anders uit, het duurde daarom ook redelijk wat ti
 
 Zo ziet mijn code eruit 
 
-```
+``` JS
 /* button 5 */
 let sprint = document.querySelector('a:nth-of-type(5)') (hier wordt html geselecteerd)
 
