@@ -38,7 +38,8 @@ als eerste heb ik een klein stukje CSS geschreven, vervolgens heb ik de anker ta
 
 (het is een animatie dus kan niet echt laten zien. De animatie is Transform: rotateX(360deg);)
  
-![Uploading Scherm­afbeelding 2023-12-13 om 10.18.53.png…]()
+<img width="98" alt="Scherm­afbeelding 2023-12-13 om 10 18 53" src="https://github.com/BibekMA/fix-the-flow-ui-events/assets/144009662/bd5bcd45-5b60-45e9-a40c-f542788aa8a1">
+
 
 
 
